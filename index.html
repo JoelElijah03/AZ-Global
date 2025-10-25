@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AZ Global Transportation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #000;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 40px;
+      background-color: #000;
+      border-bottom: 1px solid #cba135;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo img {
+      height: 55px;
+      border-radius: 8px;
+    }
+
+    .nav-links a {
+      color: #cba135;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('https://images.unsplash.com/photo-1517142089942-ba376ce32a0a?auto=format&fit=crop&w=1500&q=80')
+        center/cover no-repeat;
+      height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: #cba135;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin-bottom: 25px;
+    }
+
+    .btn-gold {
+      background-color: #cba135;
+      color: #000;
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-gold:hover {
+      background-color: #fff;
+      color: #000;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 10%;
+    }
+
+    h2 {
+      color: #cba135;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .services, .why-us {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background-color: #111;
+      border: 1px solid #cba135;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* Contact */
+    #contact {
+      text-align: center;
+      background-color: #0b0b0b;
+      border-top: 1px solid #cba135;
+      border-bottom: 1px solid #cba135;
+      padding: 50px 10%;
+    }
+
+    #contact a {
+      color: #cba135;
+      text-decoration: none;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111;
+      padding: 35px;
+      text-align: center;
+      color: #bbb;
+      font-size: 0.9rem;
+      border-top: 1px solid #cba135;
+    }
+
+    footer a {
+      color: #cba135;
+      text-decoration: none;
+    }
+
+    /* WhatsApp Floating Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #cba135;
+      border-radius: 50%;
+      width: 65px;
+      height: 65px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s, background-color 0.3s;
+      z-index: 999;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #fff;
+      transform: scale(1.1);
+    }
+
+    .whatsapp-float img {
+      width: 35px;
+      height: 35px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .nav-links {
+        margin-top: 10px;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .btn-gold {
+        padding: 10px 22px;
+      }
+
+      section {
+        padding: 40px 5%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="https://i.postimg.cc/6Qn39PJP/Whats-App-Image-2025-10-25-at-12-08-06.jpg" alt="AZ Global Logo" />
+    </div>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>AZ Global Transportation</h1>
+    <p>Luxury. Reliability. Precision.<br>Premium staff transfer service from home to the airport, 24/7.</p>
+    <a href="https://wa.me/60123456789?text=Hi%20AZ%20Global%2C%20I%E2%80%99d%20like%20to%20book%20an%20airport%20transfer." target="_blank" class="btn-gold">Book Now</a>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Daily Staff Transfers</h3>
+        <p>Reliable door-to-door transport service for airport employees — safe and on time.</p>
+      </div>
+      <div class="card">
+        <h3>Flexible Scheduling</h3>
+        <p>Pick-up and drop-off times tailored to flight rosters and staff shifts.</p>
+      </div>
+      <div class="card">
+        <h3>Corporate Contracts</h3>
+        <p>Customized transport plans for airlines, ground handlers, and airport service providers.</p>
+      </div>
+      <div class="card">
+        <h3>Night & Early Morning Rides</h3>
+        <p>Available at all hours — because airport operations never stop.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why">
+    <h2>Why Choose AZ Global</h2>
+    <div class="why-us">
+      <div class="card">
+        <h3>Professional Drivers</h3>
+        <p>Trained, uniformed, and punctual — ensuring every ride meets our high standards.</p>
+      </div>
+      <div class="card">
+        <h3>Premium Fleet</h3>
+        <p>Comfortable, air-conditioned vehicles maintained with care and attention.</p>
+      </div>
+      <div class="card">
+        <h3>24/7 Support</h3>
+        <p>Round-the-clock assistance through phone or WhatsApp for any travel needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Book Your Ride</h2>
+    <p>Email: <a href="mailto:bookings@azglobal.com">bookings@azglobal.com</a></p>
+    <p>Call / WhatsApp: +60 12-345 6789</p>
+    <p>Service Area: Kuala Lumpur • Subang • and nearby airports</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 AZ Global Transportation | Designed with 🖤 & <span style="color:#cba135;">Gold</span>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/60123456789?text=Hi%20AZ%20Global%2C%20I%E2%80%99d%20like%20to%20book%20an%20airport%20transfer."
+    class="whatsapp-float"
+    target="_blank"
+    aria-label="Chat on WhatsApp"
+  >
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+  </a>
+
+</body>
+</html>
